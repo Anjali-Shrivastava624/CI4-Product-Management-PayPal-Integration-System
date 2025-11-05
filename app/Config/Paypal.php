@@ -8,7 +8,7 @@ class Paypal extends BaseConfig
 {
 	public string $clientId;
 	public string $secret;
-	public string $environment; // 'sandbox' or 'live'
+	public string $environment;
 
 	public function __construct()
 	{
@@ -25,6 +25,10 @@ class Paypal extends BaseConfig
 			: 'https://api-m.sandbox.paypal.com';
 	}
 }
+
+
+
+
 
 
 

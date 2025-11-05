@@ -44,7 +44,6 @@ class Products extends BaseController
 			'price' => 'required|decimal',
 			'image_file' => 'uploaded[image_file]|is_image[image_file]|max_size[image_file,4096]|mime_in[image_file,image/jpg,image/jpeg,image/png,image/webp]'
 		];
-		// Make image optional: if not uploaded, remove image rules
 		if ($this->request->getFile('image_file')?->getError() === UPLOAD_ERR_NO_FILE) {
 			unset($rules['image_file']);
 		}

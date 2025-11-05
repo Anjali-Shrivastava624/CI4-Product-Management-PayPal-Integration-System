@@ -3,8 +3,8 @@
 <?= $this->section('content') ?>
 <div class="row align-items-center mb-5">
     <div class="col-12 col-lg-7 mb-4 mb-lg-0">
-        <h1 class="display-5 fw-bold mb-3">🏪 MyStore - Welcome</h1>
-        <p class="lead text-muted">Browse our amazing products and shop with confidence using secure PayPal payments.</p>
+        <h1 class="display-5 fw-bold mb-3">Welcome to MyStore</h1>
+        <p class="lead text-muted">Your one-stop destination for great products and safe PayPal payments every time.</p>
         <div class="mt-4 d-flex gap-2">
             <?php if (! session()->get('isLoggedIn')): ?>
                 <a class="btn btn-success btn-lg" href="<?= site_url('/auth/register') ?>">Register</a>
@@ -20,13 +20,13 @@
             <h5 class="mb-3">Quick Links</h5>
             <ul class="list-unstyled mb-0">
                 <?php if (! session()->get('isLoggedIn')): ?>
-                    <li class="mb-2"><a href="<?= site_url('/auth/register') ?>" class="text-decoration-none">📝 Create an account</a></li>
-                    <li class="mb-2"><a href="<?= site_url('/auth/login') ?>" class="text-decoration-none">🔐 Sign in</a></li>
+                    <li class="mb-2"><a href="<?= site_url('/auth/register') ?>" class="text-decoration-none">Create an account</a></li>
+                    <li class="mb-2"><a href="<?= site_url('/auth/login') ?>" class="text-decoration-none">Sign in</a></li>
                 <?php endif; ?>
-                <li class="mb-2"><a href="<?= site_url('/products') ?>" class="text-decoration-none">🛒 Browse Products</a></li>
+                <li class="mb-2"><a href="<?= site_url('/products') ?>" class="text-decoration-none">Browse Products</a></li>
                 <?php if (session()->get('isLoggedIn')): ?>
-                    <li class="mb-2"><a href="<?= site_url('/dashboard') ?>" class="text-decoration-none">🏠 Dashboard</a></li>
-                    <li class="mb-2"><a href="<?= site_url('/orders') ?>" class="text-decoration-none">🛍️ My Purchases</a></li>
+                    <li class="mb-2"><a href="<?= site_url('/dashboard') ?>" class="text-decoration-none">Dashboard</a></li>
+                    <li class="mb-2"><a href="<?= site_url('/orders') ?>" class="text-decoration-none">My Purchases</a></li>
                 <?php endif; ?>
             </ul>
         </div>
@@ -36,7 +36,7 @@
 <?php if (!empty($products)): ?>
 <div class="row">
     <div class="col-12">
-        <h2 class="mb-4">🧾 Featured Products</h2>
+        <h2 class="mb-4">Featured Products</h2>
         <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-3">
             <?php foreach ($products as $p): ?>
                 <div class="col">
@@ -54,7 +54,7 @@
                             <div class="mt-auto d-flex gap-2">
                                 <a href="<?= site_url('products/' . $p['id']) ?>" class="btn btn-sm btn-primary flex-fill">View</a>
                                 <?php if (session()->get('isLoggedIn')): ?>
-                                    <a href="<?= site_url('products/' . $p['id']) ?>" class="btn btn-sm btn-success flex-fill">🛒 Buy</a>
+                                    <a href="<?= site_url('products/' . $p['id']) ?>" class="btn btn-sm btn-success flex-fill">Buy</a>
                                 <?php endif; ?>
                             </div>
                         </div>

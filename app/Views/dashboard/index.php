@@ -7,7 +7,7 @@
             <div class="d-flex justify-content-between align-items-center">
                 <div>
                     <h2 class="mb-1">Dashboard</h2>
-                    <p class="text-muted mb-0">Welcome <?= esc($user_name) ?> 👋</p>
+                    <p class="text-muted mb-0">Welcome <?= esc($user_name) ?></p>
                 </div>
                 <div>
                     <a class="btn btn-primary" href="<?= site_url('/products') ?>">Manage Products</a>
@@ -55,7 +55,7 @@
                             <div class="d-flex flex-wrap gap-2">
                                 <a class="btn btn-sm btn-outline-primary" href="<?= site_url('products/create') ?>">Create Product</a>
                                 <a class="btn btn-sm btn-outline-secondary" href="<?= site_url('products') ?>">All Products</a>
-                                <a class="btn btn-sm btn-outline-success" href="<?= site_url('orders') ?>">🛍️ My Purchases</a>
+                                <a class="btn btn-sm btn-outline-success" href="<?= site_url('orders') ?>">My Purchases</a>
                             </div>
                         </div>
                     </div>
@@ -77,7 +77,7 @@
                                         <div class="mb-2 text-muted">$<?= number_format((float)$p['price'], 2) ?></div>
                                         <div class="mt-auto d-flex gap-2">
                                             <a class="btn btn-sm btn-primary" href="<?= site_url('products/' . $p['id']) ?>">View</a>
-                                            <a class="btn btn-sm btn-success" href="<?= site_url('products/' . $p['id']) ?>">🛒 Buy</a>
+                                            <a class="btn btn-sm btn-success" href="<?= site_url('products/' . $p['id']) ?>">Buy</a>
                                             <a class="btn btn-sm btn-outline-secondary" href="<?= site_url('products/' . $p['id'] . '/edit') ?>">Edit</a>
                                         </div>
                                     </div>

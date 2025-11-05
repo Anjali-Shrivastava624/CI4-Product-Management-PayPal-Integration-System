@@ -26,15 +26,10 @@ class Filters extends BaseConfig
      */
     public array $globals = [
         'before' => [
-            // CSRF will be active on all routes except auth pages
             'csrf' => ['except' => ['auth/*']],
-            // 'honeypot',
-            // 'invalidchars',
         ],
         'after' => [
             'toolbar',
-            // 'honeypot',
-            // 'secureheaders',
         ],
     ];
 
@@ -42,14 +37,12 @@ class Filters extends BaseConfig
      * Method-specific filters.
      */
     public array $methods = [
-        // 'post' => ['csrf'],
     ];
 
     /**
      * Filters by route pattern.
      */
     public array $filters = [
-        // protect dashboard and related pages
         'auth' => ['before' => ['dashboard', 'dashboard/*']],
     ];
 }

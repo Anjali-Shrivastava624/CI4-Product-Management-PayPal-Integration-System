@@ -2,15 +2,13 @@
 
 <?= $this->section('content') ?>
 <div class="d-flex justify-content-between align-items-center mb-3">
-    <h2 class="mb-0">🛍️ My Purchases</h2>
+    <h2 class="mb-0">My Purchases</h2>
     <a href="<?= site_url('products') ?>" class="btn btn-primary">Continue Shopping</a>
 </div>
 
 <?php if (empty($orders)): ?>
     <div class="card p-5 text-center">
-        <div class="mb-3">
-            <div class="display-4">🛒</div>
-        </div>
+        <div class="mb-3"></div>
         <h4 class="mb-3">No purchases yet</h4>
         <p class="text-muted mb-4">Start shopping to see your orders here!</p>
         <a href="<?= site_url('products') ?>" class="btn btn-primary">Browse Products</a>
@@ -71,4 +69,8 @@
 <?php endif; ?>
 
 <?= $this->endSection() ?>
+
+
+
+
 

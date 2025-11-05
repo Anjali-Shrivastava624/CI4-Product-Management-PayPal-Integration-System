@@ -54,7 +54,6 @@ if (empty($paypalClientId)): ?>
 <script src="https://www.paypal.com/sdk/js?client-id=<?= esc($paypalClientId) ?>&currency=USD&intent=capture"></script>
 <script>
 	(function(){
-		// Clear loading spinner
 		document.getElementById('paypal-button-container').innerHTML = '';
 		
 		const csrfTokenName = '<?= csrf_token() ?>';
@@ -62,7 +61,6 @@ if (empty($paypalClientId)): ?>
 		const productId = <?= (int)$product['id'] ?>;
 		const paypalClientId = '<?= esc($paypalClientId) ?>';
 		
-		// Check if PayPal SDK loaded
 		if (typeof paypal === 'undefined') {
 			document.getElementById('paypal-button-container').innerHTML = 
 				'<div class="alert alert-danger">PayPal SDK failed to load. Please check your internet connection and try again.</div>';

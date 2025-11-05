@@ -2,8 +2,10 @@
 
 <?= $this->section('content') ?>
 <div class="d-flex justify-content-between align-items-center mb-3">
-	<h2 class="mb-0">Products</h2>
-	<a href="<?= site_url('products/create') ?>" class="btn btn-primary">Create Product</a>
+    <h2 class="mb-0">Products</h2>
+    <?php if (session()->get('isLoggedIn')): ?>
+        <a href="<?= site_url('products/create') ?>" class="btn btn-primary">Create Product</a>
+    <?php endif; ?>
 </div>
 
 <?php if (session()->getFlashdata('message')): ?>
@@ -30,14 +32,15 @@
                         <div class="mt-auto d-flex flex-wrap gap-2">
                             <a href="<?= site_url('products/' . $p['id']) ?>" class="btn btn-sm btn-primary">View</a>
                             <?php if (session()->get('isLoggedIn')): ?>
-                                <a href="<?= site_url('products/' . $p['id']) ?>" class="btn btn-sm btn-success">🛒 Buy</a>
+                                <a href="<?= site_url('products/' . $p['id']) ?>" class="btn btn-sm btn-success">Buy</a>
+                                <a href="<?= site_url('products/' . $p['id'] . '/edit') ?>" class="btn btn-sm btn-outline-secondary">Edit</a>
+                                <form action="<?= site_url('products/' . $p['id']) ?>" method="post" onsubmit="return confirm('Delete this product?')" class="d-inline">
+                                    <?= csrf_field() ?>
+                                    <input type="hidden" name="_method" value="DELETE" />
+                                    <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
+                                </form>
                             <?php endif; ?>
-                            <a href="<?= site_url('products/' . $p['id'] . '/edit') ?>" class="btn btn-sm btn-outline-secondary">Edit</a>
-                            <form action="<?= site_url('products/' . $p['id']) ?>" method="post" onsubmit="return confirm('Delete this product?')" class="d-inline">
-                                <?= csrf_field() ?>
-                                <input type="hidden" name="_method" value="DELETE" />
-                                <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
-                            </form>
+
                         </div>
                     </div>
                 </div>
@@ -47,7 +50,3 @@
 <?php endif; ?>
 
 <?= $this->endSection() ?>
-
-
-
-

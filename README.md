@@ -4,12 +4,11 @@ A modern e-commerce application built with CodeIgniter 4 featuring product manag
 
 ## Features
 
-- 🛍️ **Product Management**: CRUD operations for products with image upload
-- 💳 **PayPal Integration**: Secure payment processing via PayPal
-- 👤 **User Authentication**: Login/Register system with session management
-- 📊 **Dashboard**: Analytics with KPI cards (Products, Orders, Revenue)
-- 🛒 **My Purchases**: Order history tracking
-- 🎨 **Modern UI**: Bootstrap 5 with responsive design
+- **Product Management**: CRUD operations for products with image upload
+- **PayPal Integration**: Secure payment processing via PayPal
+- **User Authentication**: Login/Register system with session management
+- **Dashboard**: Analytics with KPI cards (Products, Orders, Revenue)
+- **My Purchases**: Order history tracking
 
 ## Installation
 
@@ -56,7 +55,7 @@ php spark migrate
 1. Login to your account
 2. Browse products
 3. Click on a product to view details
-4. Click "🛒 Buy Now via PayPal" button
+4. Click "Buy Now via PayPal" button
 5. Complete payment via PayPal
 6. View order in "My Purchases"
 
@@ -90,11 +89,6 @@ app/
 └── Database/
     └── Migrations/       # Database migrations
 ```
-
-## License
-
-MIT License
-
 ## Author
 
 Anjali Shrivastava
