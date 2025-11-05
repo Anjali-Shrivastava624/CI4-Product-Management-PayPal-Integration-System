@@ -1,0 +1,40 @@
+#--------------------------------------------------------------------
+# ENVIRONMENT
+#--------------------------------------------------------------------
+
+CI_ENVIRONMENT = development
+
+#--------------------------------------------------------------------
+# APP
+#--------------------------------------------------------------------
+
+app.baseURL = 'http://localhost:8080/'
+
+#--------------------------------------------------------------------
+# DATABASE
+#--------------------------------------------------------------------
+
+database.default.hostname = localhost
+database.default.database = ci4
+database.default.username = root
+database.default.password = password
+database.default.DBDriver = MySQLi
+
+#--------------------------------------------------------------------
+# PAYPAL CONFIGURATION
+#--------------------------------------------------------------------
+
+PAYPAL_CLIENT_ID = 'AeoTN3SNmRhLsXwP97pokzxTnStl9zCng-X79dWjvIwcnnUIPVkvujZBoPwFNJSBCmYOdcIOkD-LJKen'
+PAYPAL_SECRET = ''
+PAYPAL_ENV = 'sandbox'
+
+#--------------------------------------------------------------------
+# IMPORTANT: PayPal Secret Key Required!
+#--------------------------------------------------------------------
+# Step 1: Go to https://developer.paypal.com/
+# Step 2: Login with your PayPal account
+# Step 3: Go to Dashboard > My Apps & Credentials
+# Step 4: Find your app and click "Show" next to "Secret"
+# Step 5: Copy the Secret key and paste it above:
+#         PAYPAL_SECRET = 'paste_your_secret_key_here'
+#--------------------------------------------------------------------
